@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background: skyblue;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    background: url('arka-plan.png');
+    background-size: cover;
+}
